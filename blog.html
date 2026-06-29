@@ -1,0 +1,323 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - LeadsForge Agency</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .page-header { padding: 10rem 0 5rem; background: var(--card-bg); text-align: center; }
+    .blog-toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 3rem; flex-wrap: wrap; gap: 1.5rem; }
+    .search-bar { position: relative; width: 100%; max-width: 400px; }
+    .search-bar input {
+      width: 100%; padding: 1rem 1.5rem 1rem 3rem; border-radius: 30px;
+      border: 1px solid var(--border-color); background: var(--card-bg); color: var(--text-main); outline: none; transition: var(--transition);
+    }
+    .search-bar input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(79,70,229,0.1); }
+    .search-bar i { position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: var(--text-muted); }
+    .categories { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .category-btn {
+      padding: 0.5rem 1.5rem; border-radius: 20px; border: 1px solid var(--border-color); background: var(--card-bg);
+      color: var(--text-muted); cursor: pointer; transition: var(--transition);
+    }
+    .category-btn:hover, .category-btn.active { background: var(--primary); color: white; border-color: var(--primary); }
+    
+    .blog-card {
+      background: var(--card-bg); border: 1px solid var(--border-color); border-radius: var(--radius); overflow: hidden;
+      transition: var(--transition);
+    }
+    .blog-card:hover { transform: translateY(-10px); box-shadow: var(--shadow-hover); }
+    .blog-img { width: 100%; height: 240px; object-fit: cover; transition: var(--transition); }
+    .blog-card:hover .blog-img { transform: scale(1.05); }
+    .blog-img-wrapper { overflow: hidden; }
+    .blog-content { padding: 2rem; }
+    .blog-meta { display: flex; gap: 1rem; color: var(--text-muted); font-size: 0.875rem; margin-bottom: 1rem; }
+    .read-more {
+      display: inline-flex; align-items: center; gap: 0.5rem; color: var(--primary); font-weight: 600; margin-top: 1.5rem;
+      position: relative;
+    }
+    .read-more::after {
+      content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 2px; background: var(--primary); transition: width 0.3s;
+    }
+    .read-more:hover::after { width: 100%; }
+  </style>
+</head>
+<body>
+  <div id="loader"><div class="spinner"></div></div>
+  <div id="scroll-progress"></div>
+
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="ri-rocket-fill" style="color: var(--primary);"></i>
+        Leads<span>Forge</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="cases.html" class="nav-link">Case Studies</a></li>
+        <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle Dark Mode">
+          <i class="ri-moon-line"></i>
+        </button>
+        <a href="book-call.html" class="btn btn-primary">Book Free Call</a>
+      </div>
+      <button class="mobile-menu-btn" aria-label="Open Menu">
+        <i class="ri-menu-3-line"></i>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="page-header">
+      <div class="container reveal">
+        <h1 class="section-title">Insights & <span class="text-gradient">Resources</span></h1>
+        <p class="section-subtitle">Latest strategies, tips, and insights to supercharge your B2B lead generation efforts.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="blog-toolbar reveal">
+          <div class="categories" id="blog-categories">
+            <button class="category-btn active" data-filter="all">All</button>
+            <button class="category-btn" data-filter="cold-email">Cold Email</button>
+            <button class="category-btn" data-filter="linkedin">LinkedIn</button>
+            <button class="category-btn" data-filter="sales">Sales</button>
+            <button class="category-btn" data-filter="growth">Growth</button>
+          </div>
+          <div class="search-bar">
+            <i class="ri-search-line"></i>
+            <input type="text" id="blog-search" placeholder="Search articles...">
+          </div>
+        </div>
+
+        <div class="grid grid-3" id="blog-grid">
+          <!-- Blog 1 -->
+          <div class="blog-card reveal" data-category="cold-email" style="transition: opacity 0.3s ease;">
+            <div class="blog-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop" alt="Blog 1" class="blog-img">
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span><i class="ri-calendar-line"></i> Oct 12, 2025</span>
+                <span><i class="ri-price-tag-3-line"></i> Cold Email</span>
+              </div>
+              <h3 class="mb-2">How to write cold emails that actually get replies in 2026</h3>
+              <p class="text-muted">Discover the exact templates and frameworks we use to generate a 15% reply rate for our clients.</p>
+              <a href="blog-post.html" class="read-more">Read Article <i class="ri-arrow-right-line"></i></a>
+            </div>
+          </div>
+          <!-- Blog 2 -->
+          <div class="blog-card reveal" data-category="linkedin" style="transition-delay: 0.1s; transition: opacity 0.3s ease;">
+            <div class="blog-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=600&auto=format&fit=crop" alt="Blog 2" class="blog-img">
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span><i class="ri-calendar-line"></i> Oct 05, 2025</span>
+                <span><i class="ri-price-tag-3-line"></i> LinkedIn</span>
+              </div>
+              <h3 class="mb-2">The ultimate guide to LinkedIn Social Selling</h3>
+              <p class="text-muted">Learn how to optimize your profile and connect with key decision makers effectively.</p>
+              <a href="blog-post.html" class="read-more">Read Article <i class="ri-arrow-right-line"></i></a>
+            </div>
+          </div>
+          <!-- Blog 3 -->
+          <div class="blog-card reveal" data-category="growth" style="transition-delay: 0.2s; transition: opacity 0.3s ease;">
+            <div class="blog-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&auto=format&fit=crop" alt="Blog 3" class="blog-img">
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span><i class="ri-calendar-line"></i> Sep 28, 2025</span>
+                <span><i class="ri-price-tag-3-line"></i> Growth</span>
+              </div>
+              <h3 class="mb-2">Why inbound marketing isn't enough anymore</h3>
+              <p class="text-muted">Waiting for leads to come to you is a dying strategy. Why you need an outbound machine.</p>
+              <a href="blog-post.html" class="read-more">Read Article <i class="ri-arrow-right-line"></i></a>
+            </div>
+          </div>
+          <!-- Blog 4 -->
+          <div class="blog-card reveal" data-category="sales" style="transition: opacity 0.3s ease;">
+            <div class="blog-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1552581234-26160f608093?w=600&auto=format&fit=crop" alt="Blog 4" class="blog-img">
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span><i class="ri-calendar-line"></i> Sep 15, 2025</span>
+                <span><i class="ri-price-tag-3-line"></i> Sales</span>
+              </div>
+              <h3 class="mb-2">Closing high-ticket B2B deals over Zoom</h3>
+              <p class="text-muted">Master the art of the discovery call and close deals with confidence and authority.</p>
+              <a href="blog-post.html" class="read-more">Read Article <i class="ri-arrow-right-line"></i></a>
+            </div>
+          </div>
+          <!-- Blog 5 -->
+          <div class="blog-card reveal" data-category="cold-email" style="transition-delay: 0.1s; transition: opacity 0.3s ease;">
+            <div class="blog-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?w=600&auto=format&fit=crop" alt="Blog 5" class="blog-img">
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span><i class="ri-calendar-line"></i> Sep 02, 2025</span>
+                <span><i class="ri-price-tag-3-line"></i> Cold Email</span>
+              </div>
+              <h3 class="mb-2">Setting up proper email infrastructure</h3>
+              <p class="text-muted">Avoid the spam folder forever by properly configuring SPF, DKIM, and DMARC for your domains.</p>
+              <a href="blog-post.html" class="read-more">Read Article <i class="ri-arrow-right-line"></i></a>
+            </div>
+          </div>
+          <!-- Blog 6 -->
+          <div class="blog-card reveal" data-category="growth" style="transition-delay: 0.2s; transition: opacity 0.3s ease;">
+            <div class="blog-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=600&auto=format&fit=crop" alt="Blog 6" class="blog-img">
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span><i class="ri-calendar-line"></i> Aug 20, 2025</span>
+                <span><i class="ri-price-tag-3-line"></i> Growth</span>
+              </div>
+              <h3 class="mb-2">Scaling from $10k to $50k MRR in 90 days</h3>
+              <p class="text-muted">A step-by-step breakdown of how one of our agency partners scaled their client acquisition.</p>
+              <a href="blog-post.html" class="read-more">Read Article <i class="ri-arrow-right-line"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="text-center mt-4 reveal">
+          <button id="load-more-btn" class="btn btn-secondary">Load More</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+      <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo mb-3" style="display: inline-flex;">
+            <i class="ri-rocket-fill" style="color: var(--primary);"></i>
+            Leads<span>Forge</span>
+          </a>
+          <p class="text-muted mb-3" style="max-width: 300px;">The premier lead generation agency helping B2B companies scale effortlessly through predictable client acquisition.</p>
+          <div class="social-links">
+            <a href="https://linkedin.com/in/vanshx-gh" target="_blank" class="social-hover"><i class="ri-linkedin-fill"></i></a>
+            <a href="https://instagram.com/vanshx.gh" target="_blank" class="social-hover"><i class="ri-instagram-line"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Legal</h4>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms & Conditions</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="cookie.html">Cookie Policy</a></li>
+            <li><a href="refund.html">Refund Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-links">
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom" style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.05); text-align: center;">
+        <p class="text-muted">&copy; 2026 LeadsForge Agency. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Back to Top"><i class="ri-arrow-up-line"></i></button>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const filterBtns = document.querySelectorAll('.category-btn');
+      const blogCards = document.querySelectorAll('.blog-card');
+      const searchInput = document.getElementById('blog-search');
+      
+      // Category Filter
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          
+          const filterValue = btn.getAttribute('data-filter');
+          
+          blogCards.forEach(card => {
+            if(filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+              card.style.display = 'block';
+              setTimeout(() => card.style.opacity = '1', 50);
+            } else {
+              card.style.opacity = '0';
+              setTimeout(() => card.style.display = 'none', 300);
+            }
+          });
+        });
+      });
+
+      // Search Filter
+      if(searchInput) {
+        searchInput.addEventListener('input', (e) => {
+          const searchTerm = e.target.value.toLowerCase();
+          
+          filterBtns.forEach(b => b.classList.remove('active'));
+          document.querySelector('[data-filter="all"]').classList.add('active');
+
+          blogCards.forEach(card => {
+            const title = card.querySelector('h3').textContent.toLowerCase();
+            const desc = card.querySelector('.text-muted').textContent.toLowerCase();
+            
+            if(title.includes(searchTerm) || desc.includes(searchTerm)) {
+              card.style.display = 'block';
+              setTimeout(() => card.style.opacity = '1', 50);
+            } else {
+              card.style.opacity = '0';
+              setTimeout(() => card.style.display = 'none', 300);
+            }
+          });
+        });
+      }
+
+      // Load more interaction
+      const loadBtn = document.getElementById('load-more-btn');
+      if(loadBtn) {
+        loadBtn.addEventListener('click', function() {
+          const originalText = this.innerHTML;
+          this.innerHTML = '<i class="ri-loader-4-line ri-spin"></i> Loading...';
+          setTimeout(() => {
+            this.innerHTML = 'No more articles';
+            this.disabled = true;
+            this.style.opacity = '0.5';
+            this.style.cursor = 'not-allowed';
+          }, 1000);
+        });
+      }
+    });
+  </script>
+</body>
+</html>
+
+
+
+
+

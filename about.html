@@ -1,0 +1,314 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - LeadsForge Agency</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .page-header {
+      padding: 10rem 0 5rem;
+      background: var(--card-bg);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .timeline {
+      position: relative;
+      max-width: 800px;
+      margin: 4rem auto;
+    }
+
+    .timeline::after {
+      content: '';
+      position: absolute;
+      width: 4px;
+      background: var(--primary);
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      margin-left: -2px;
+      border-radius: 4px;
+    }
+
+    .timeline-item {
+      padding: 20px 40px;
+      position: relative;
+      background: inherit;
+      width: 50%;
+    }
+
+    .timeline-item::after {
+      content: '';
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      right: -10px;
+      background: var(--bg-color);
+      border: 4px solid var(--secondary);
+      top: 25px;
+      border-radius: 50%;
+      z-index: 1;
+    }
+
+    .left {
+      left: 0;
+    }
+
+    .right {
+      left: 50%;
+    }
+
+    .right::after {
+      left: -10px;
+    }
+
+    .timeline-content {
+      padding: 20px;
+      background: var(--card-bg);
+      position: relative;
+      border-radius: var(--radius);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .team-img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: var(--radius) var(--radius) 0 0;
+    }
+
+    @media screen and (max-width: 600px) {
+      .timeline::after {
+        left: 31px;
+      }
+
+      .timeline-item {
+        width: 100%;
+        padding-left: 70px;
+        padding-right: 25px;
+      }
+
+      .timeline-item::after {
+        left: 21px;
+      }
+
+      .right {
+        left: 0%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+  <div id="scroll-progress"></div>
+
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="ri-rocket-fill" style="color: var(--primary);"></i>
+        Leads<span>Forge</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="cases.html" class="nav-link">Case Studies</a></li>
+        <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle Dark Mode">
+          <i class="ri-moon-line"></i>
+        </button>
+        <a href="book-call.html" class="btn btn-primary">Book Free Call</a>
+      </div>
+      <button class="mobile-menu-btn" aria-label="Open Menu">
+        <i class="ri-menu-3-line"></i>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="page-header">
+      <div class="container reveal">
+        <h1 class="section-title">Our <span class="text-gradient">Story</span></h1>
+        <p class="section-subtitle">We are on a mission to redefine B2B growth and help businesses scale predictably.
+        </p>
+      </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section>
+      <div class="container">
+        <div class="grid grid-2">
+          <div class="card reveal">
+            <div class="card-icon"><i class="ri-focus-3-line"></i></div>
+            <h3 class="mb-2">Our Mission</h3>
+            <p class="text-muted">To empower B2B businesses with automated, scalable, and predictable client acquisition
+              systems so they can focus on what they do best: delivering value to their customers.</p>
+          </div>
+          <div class="card reveal" style="transition-delay: 0.1s;">
+            <div class="card-icon" style="color: var(--secondary); background: rgba(6,182,212,0.1);"><i
+                class="ri-eye-line"></i></div>
+            <h3 class="mb-2">Our Vision</h3>
+            <p class="text-muted">To be the global leader in data-driven lead generation, setting the standard for
+              quality, transparency, and ROI in the agency space.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values -->
+    <section style="background: var(--card-bg);">
+      <div class="container text-center">
+        <h2 class="section-title reveal">Core <span class="text-gradient">Values</span></h2>
+        <div class="grid grid-4 mt-4">
+          <div class="card reveal" style="padding: 2.5rem 1.5rem;">
+            <div class="card-icon" style="margin: 0 auto 1.5rem;"><i class="ri-search-eye-line"></i></div>
+            <h3 class="mb-1">Transparency</h3>
+            <p class="text-muted text-sm">We provide full visibility into our processes and performance metrics.</p>
+          </div>
+          <div class="card reveal" style="transition-delay: 0.1s; padding: 2.5rem 1.5rem;">
+            <div class="card-icon" style="margin: 0 auto 1.5rem; color: var(--secondary); background: rgba(6,182,212,0.1);"><i class="ri-lightbulb-flash-line"></i></div>
+            <h3 class="mb-1">Innovation</h3>
+            <p class="text-muted text-sm">Always adopting the latest tools and strategies to stay ahead.</p>
+          </div>
+          <div class="card reveal" style="transition-delay: 0.2s; padding: 2.5rem 1.5rem;">
+            <div class="card-icon" style="margin: 0 auto 1.5rem; color: var(--accent); background: rgba(139,92,246,0.1);"><i class="ri-bar-chart-grouped-line"></i></div>
+            <h3 class="mb-1">Results-Driven</h3>
+            <p class="text-muted text-sm">We measure our success entirely by the revenue we generate for you.</p>
+          </div>
+          <div class="card reveal" style="transition-delay: 0.3s; padding: 2.5rem 1.5rem;">
+            <div class="card-icon" style="margin: 0 auto 1.5rem; color: #10b981; background: rgba(16,185,129,0.1);"><i class="ri-shield-star-line"></i></div>
+            <h3 class="mb-1">Integrity</h3>
+            <p class="text-muted text-sm">We only partner with businesses we genuinely believe we can help.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline -->
+    <section>
+      <div class="container">
+        <h2 class="section-title text-center reveal">Our <span class="text-gradient">Journey</span></h2>
+        <div class="timeline mt-4">
+          <div class="timeline-item left reveal">
+            <div class="timeline-content">
+              <h3 style="color: var(--primary);">2022</h3>
+              <h4>The Inception</h4>
+              <p class="text-muted mt-1">LeadsForge Agency was founded by a team of ex-SaaS sales leaders frustrated with
+                traditional cold calling.</p>
+            </div>
+          </div>
+          <div class="timeline-item right reveal">
+            <div class="timeline-content">
+              <h3 style="color: var(--secondary);">2023</h3>
+              <h4>Scaling Up</h4>
+              <p class="text-muted mt-1">Hit our first $1M in client revenue generated, expanded our team to 15
+                specialists.</p>
+            </div>
+          </div>
+          <div class="timeline-item left reveal">
+            <div class="timeline-content">
+              <h3 style="color: var(--primary);">2024</h3>
+              <h4>Going Global</h4>
+              <p class="text-muted mt-1">Opened offices in London and New York. Partnered with Fortune 500 companies.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item right reveal">
+            <div class="timeline-content">
+              <h3 style="color: var(--secondary);">2026</h3>
+              <h4>Industry Leaders</h4>
+              <p class="text-muted mt-1">Recognized as the top B2B lead generation agency, serving over 500 active
+                clients.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section" style="padding: 3rem 0 7rem;">
+      <div class="container reveal">
+        <div style="background: rgba(20, 25, 45, 0.6); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 24px; padding: 5rem 2rem; text-align: center; box-shadow: 0 20px 40px rgba(0,0,0,0.3);">
+          <h2 style="font-size: 3.5rem; font-family: 'Poppins', sans-serif; color: white; margin-bottom: 1.2rem; font-weight: 800; letter-spacing: -0.02em;">Ready To Scale Your Business?</h2>
+          <p style="font-size: 1.2rem; color: var(--text-main); max-width: 650px; margin: 0 auto 3rem; line-height: 1.6; font-weight: 500;">
+            Book a free strategy call and discover how we can generate more qualified leads for your business.
+          </p>
+          <a href="contact.html" class="btn" style="font-size: 1.15rem; padding: 1.2rem 2.5rem; border-radius: 12px; display: inline-flex; align-items: center; justify-content: center; gap: 0.75rem; background: #7C3AED; color: white; font-weight: 600; border: none; box-shadow: 0 10px 30px rgba(124, 58, 237, 0.4); transition: transform 0.3s ease, box-shadow 0.3s ease; text-decoration: none;">
+            <i class="ri-calendar-check-line" style="font-size: 1.4rem;"></i> Book Free Call
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+      <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo mb-3" style="display: inline-flex;">
+            <i class="ri-rocket-fill" style="color: var(--primary);"></i>
+            Leads<span>Forge</span>
+          </a>
+          <p class="text-muted mb-3" style="max-width: 300px;">The premier lead generation agency helping B2B companies scale effortlessly through predictable client acquisition.</p>
+          <div class="social-links">
+            <a href="https://linkedin.com/in/vanshx-gh" target="_blank" class="social-hover"><i class="ri-linkedin-fill"></i></a>
+            <a href="https://instagram.com/vanshx.gh" target="_blank" class="social-hover"><i class="ri-instagram-line"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Legal</h4>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms & Conditions</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="cookie.html">Cookie Policy</a></li>
+            <li><a href="refund.html">Refund Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-links">
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom" style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.05); text-align: center;">
+        <p class="text-muted">&copy; 2026 LeadsForge Agency. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Back to Top"><i class="ri-arrow-up-line"></i></button>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
+
+
+
+

@@ -1,0 +1,211 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing - LeadsForge Agency</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .page-header { padding: 10rem 0 5rem; background: var(--card-bg); text-align: center; }
+    .pricing-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 3rem 2rem;
+      text-align: center;
+      transition: var(--transition);
+      position: relative;
+    }
+    .pricing-card:hover { transform: translateY(-10px); box-shadow: var(--shadow-hover); border-color: var(--primary); }
+    .pricing-card.popular {
+      border: 2px solid var(--primary);
+      transform: scale(1.05);
+      z-index: 10;
+      box-shadow: var(--shadow-lg);
+    }
+    .pricing-card.popular:hover { transform: scale(1.05) translateY(-5px); }
+    .popular-badge {
+      position: absolute;
+      top: -15px; left: 50%;
+      transform: translateX(-50%);
+      background: var(--gradient-1);
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      font-size: 0.875rem;
+      font-weight: 600;
+    }
+    .price { font-size: 3rem; font-weight: 800; color: var(--text-main); margin: 1.5rem 0; font-family: 'Poppins', sans-serif; }
+    .price span { font-size: 1rem; font-weight: 500; color: var(--text-muted); }
+    .pricing-features { text-align: left; margin: 2rem 0; }
+    .pricing-features li { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; color: var(--text-muted); }
+    .pricing-features li i { color: var(--primary); font-size: 1.25rem; }
+    
+    @media (max-width: 992px) {
+      .pricing-card.popular { transform: scale(1); }
+      .pricing-card.popular:hover { transform: translateY(-5px); }
+    }
+  </style>
+</head>
+<body>
+  <div id="loader"><div class="spinner"></div></div>
+  <div id="scroll-progress"></div>
+
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="ri-rocket-fill" style="color: var(--primary);"></i>
+        Leads<span>Forge</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="cases.html" class="nav-link">Case Studies</a></li>
+        <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle Dark Mode">
+          <i class="ri-moon-line"></i>
+        </button>
+        <a href="book-call.html" class="btn btn-primary">Book Free Call</a>
+      </div>
+      <button class="mobile-menu-btn" aria-label="Open Menu">
+        <i class="ri-menu-3-line"></i>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="page-header">
+      <div class="container reveal">
+        <h1 class="section-title">Transparent <span class="text-gradient">Pricing</span></h1>
+        <p class="section-subtitle">Choose the plan that fits your growth goals. No hidden fees, just results.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="grid grid-3" style="align-items: center;">
+          <!-- Starter Plan -->
+          <div class="pricing-card reveal">
+            <h3>Starter</h3>
+            <p class="text-muted mt-2">Perfect for small teams testing outbound.</p>
+            <div class="price">$1,499<span>/mo</span></div>
+            <a href="contact.html" class="btn btn-secondary" style="width: 100%;">Get Started</a>
+            <ul class="pricing-features mt-4">
+              <li><i class="ri-checkbox-circle-fill"></i> 1,000 Targeted Leads/mo</li>
+              <li><i class="ri-checkbox-circle-fill"></i> 2 Email Domains Setup</li>
+              <li><i class="ri-checkbox-circle-fill"></i> A/B Testing Copywriting</li>
+              <li><i class="ri-checkbox-circle-fill"></i> 5-10 Guaranteed Meetings</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Bi-weekly Reporting</li>
+            </ul>
+          </div>
+          
+          <!-- Growth Plan -->
+          <div class="pricing-card popular reveal" style="transition-delay: 0.1s;">
+            <div class="popular-badge">Most Popular</div>
+            <h3>Growth</h3>
+            <p class="text-muted mt-2">For companies ready to scale aggressively.</p>
+            <div class="price">$2,999<span>/mo</span></div>
+            <a href="contact.html" class="btn btn-primary" style="width: 100%;">Get Started</a>
+            <ul class="pricing-features mt-4">
+              <li><i class="ri-checkbox-circle-fill"></i> 3,000 Targeted Leads/mo</li>
+              <li><i class="ri-checkbox-circle-fill"></i> 5 Email Domains Setup</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Omnichannel (Email + LinkedIn)</li>
+              <li><i class="ri-checkbox-circle-fill"></i> 15-25 Guaranteed Meetings</li>
+              <li><i class="ri-checkbox-circle-fill"></i> CRM Integration</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Weekly Strategy Calls</li>
+            </ul>
+          </div>
+          
+          <!-- Premium Plan -->
+          <div class="pricing-card reveal" style="transition-delay: 0.2s;">
+            <h3>Premium</h3>
+            <p class="text-muted mt-2">Complete done-for-you acquisition machine.</p>
+            <div class="price">$4,999<span>/mo</span></div>
+            <a href="contact.html" class="btn btn-secondary" style="width: 100%;">Get Started</a>
+            <ul class="pricing-features mt-4">
+              <li><i class="ri-checkbox-circle-fill"></i> Unlimited Targeted Leads</li>
+              <li><i class="ri-checkbox-circle-fill"></i> 10+ Email Domains Setup</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Full Funnel Optimization</li>
+              <li><i class="ri-checkbox-circle-fill"></i> 30+ Guaranteed Meetings</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Dedicated SDR Assigned</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Slack Channel Access</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section style="background: var(--card-bg);">
+      <div class="container text-center reveal">
+        <h2 class="section-title">Have <span class="text-gradient">Questions?</span></h2>
+        <p class="section-subtitle">We have answers. Book a call to discuss custom needs.</p>
+        <a href="contact.html" class="btn btn-primary mt-4">Book A Call Now</a>
+      </div>
+    </section>
+  </main>
+
+      <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo mb-3" style="display: inline-flex;">
+            <i class="ri-rocket-fill" style="color: var(--primary);"></i>
+            Leads<span>Forge</span>
+          </a>
+          <p class="text-muted mb-3" style="max-width: 300px;">The premier lead generation agency helping B2B companies scale effortlessly through predictable client acquisition.</p>
+          <div class="social-links">
+            <a href="https://linkedin.com/in/vanshx-gh" target="_blank" class="social-hover"><i class="ri-linkedin-fill"></i></a>
+            <a href="https://instagram.com/vanshx.gh" target="_blank" class="social-hover"><i class="ri-instagram-line"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Legal</h4>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms & Conditions</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="cookie.html">Cookie Policy</a></li>
+            <li><a href="refund.html">Refund Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-links">
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom" style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.05); text-align: center;">
+        <p class="text-muted">&copy; 2026 LeadsForge Agency. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Back to Top"><i class="ri-arrow-up-line"></i></button>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
+
+
+

@@ -1,0 +1,241 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testimonials - LeadsForge Agency</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .page-header { padding: 10rem 0 5rem; background: var(--card-bg); text-align: center; }
+    
+    /* Video Testimonials */
+    .video-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; margin-bottom: 4rem; }
+    .video-card { background: var(--bg-color); border: 1px solid var(--border-color); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition); }
+    .video-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); }
+    .video-wrapper { position: relative; width: 100%; padding-bottom: 56.25%; background: #000; }
+    .video-wrapper img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.7; transition: var(--transition); }
+    .video-card:hover .video-wrapper img { opacity: 0.5; }
+    .play-btn { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 60px; height: 60px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; cursor: pointer; transition: var(--transition); box-shadow: 0 0 20px rgba(79,70,229,0.5); }
+    .play-btn:hover { transform: translate(-50%, -50%) scale(1.1); }
+    .video-info { padding: 1.5rem; }
+    
+    /* Text Testimonials Carousel */
+    .carousel-container { position: relative; overflow: hidden; padding: 2rem 0; margin-top: 4rem; }
+    .carousel-track { display: flex; gap: 2rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 2rem; scrollbar-width: none; }
+    .carousel-track::-webkit-scrollbar { display: none; }
+    .testimonial-card { min-width: 350px; scroll-snap-align: center; background: var(--card-bg); padding: 2rem; border-radius: var(--radius); border: 1px solid var(--border-color); transition: var(--transition); }
+    .testimonial-card:hover { border-color: var(--primary); }
+    .stars { color: #F59E0B; margin-bottom: 1rem; font-size: 1.25rem; }
+    .client-info { display: flex; align-items: center; gap: 1rem; margin-top: 1.5rem; }
+    .client-img { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; }
+    
+    @media (max-width: 768px) {
+      .video-grid { grid-template-columns: 1fr; }
+      .testimonial-card { min-width: 280px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="loader"><div class="spinner"></div></div>
+  <div id="scroll-progress"></div>
+
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="ri-rocket-fill" style="color: var(--primary);"></i>
+        Leads<span>Forge</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="cases.html" class="nav-link">Case Studies</a></li>
+        <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle Dark Mode">
+          <i class="ri-moon-line"></i>
+        </button>
+        <a href="book-call.html" class="btn btn-primary">Book Free Call</a>
+      </div>
+      <button class="mobile-menu-btn" aria-label="Open Menu">
+        <i class="ri-menu-3-line"></i>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="page-header">
+      <div class="container reveal">
+        <h1 class="section-title">Client <span class="text-gradient">Testimonials</span></h1>
+        <p class="section-subtitle">Don't just take our word for it. Hear from the founders and sales leaders who have transformed their pipeline with us.</p>
+      </div>
+    </section>
+
+    <!-- Video Testimonials -->
+    <section>
+      <div class="container">
+        <h2 class="text-center mb-4 reveal">Hear From Our Partners</h2>
+        <div class="video-grid">
+          <div class="video-card reveal">
+            <div class="video-wrapper">
+              <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32d7?w=800&auto=format&fit=crop" alt="Video Thumbnail">
+              <div class="play-btn"><i class="ri-play-fill"></i></div>
+            </div>
+            <div class="video-info">
+              <h4>"LeadsForge completely solved our pipeline problem."</h4>
+              <p class="text-muted mt-1 text-sm">Mark T., CEO at CloudSync</p>
+            </div>
+          </div>
+          <div class="video-card reveal" style="transition-delay: 0.1s;">
+            <div class="video-wrapper">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&auto=format&fit=crop" alt="Video Thumbnail">
+              <div class="play-btn"><i class="ri-play-fill"></i></div>
+            </div>
+            <div class="video-info">
+              <h4>"We scaled from $50k to $150k MRR in 6 months."</h4>
+              <p class="text-muted mt-1 text-sm">Sarah L., VP Sales at MetricFlow</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Text Testimonials Carousel -->
+    <section style="background: var(--card-bg);">
+      <div class="container">
+        <h2 class="text-center reveal">What People Are <span class="text-gradient">Saying</span></h2>
+        
+        <div class="carousel-container reveal mt-4">
+          <div class="carousel-track">
+            <!-- Card 1 -->
+            <div class="testimonial-card">
+              <div class="stars">
+                <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+              </div>
+              <p>"Working with LeadsForge Agency is like having a dedicated outbound team without the overhead. They handle everything and just send us qualified meetings."</p>
+              <div class="client-info">
+                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&auto=format&fit=crop" class="client-img" alt="Client">
+                <div>
+                  <h4 style="font-size: 1rem;">James Wilson</h4>
+                  <p class="text-muted text-sm">Founder, TechStack</p>
+                </div>
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="testimonial-card">
+              <div class="stars">
+                <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+              </div>
+              <p>"Their cold email infrastructure is incredible. We went from landing in spam to getting a 22% reply rate from Enterprise decision makers."</p>
+              <div class="client-info">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop" class="client-img" alt="Client">
+                <div>
+                  <h4 style="font-size: 1rem;">Emily Davis</h4>
+                  <p class="text-muted text-sm">CMO, Horizon SaaS</p>
+                </div>
+              </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="testimonial-card">
+              <div class="stars">
+                <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-half-fill"></i>
+              </div>
+              <p>"The best investment we made this year. They generated $400k in pipeline in our first 90 days working together. Absolutely highly recommended!"</p>
+              <div class="client-info">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop" class="client-img" alt="Client">
+                <div>
+                  <h4 style="font-size: 1rem;">Robert Chen</h4>
+                  <p class="text-muted text-sm">Director of Sales, Nexus</p>
+                </div>
+              </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="testimonial-card">
+              <div class="stars">
+                <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+              </div>
+              <p>"We tried running ads, but B2B is tough. LeadsForge's targeted LinkedIn approach finally connected us with the right buyers."</p>
+              <div class="client-info">
+                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&auto=format&fit=crop" class="client-img" alt="Client">
+                <div>
+                  <h4 style="font-size: 1rem;">Amanda Moore</h4>
+                  <p class="text-muted text-sm">CEO, DataCore</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section>
+      <div class="container text-center reveal">
+        <h2 class="section-title">Ready to see these results for yourself?</h2>
+        <a href="contact.html" class="btn btn-primary mt-4">Let's Build Your Outbound Machine</a>
+      </div>
+    </section>
+  </main>
+
+      <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo mb-3" style="display: inline-flex;">
+            <i class="ri-rocket-fill" style="color: var(--primary);"></i>
+            Leads<span>Forge</span>
+          </a>
+          <p class="text-muted mb-3" style="max-width: 300px;">The premier lead generation agency helping B2B companies scale effortlessly through predictable client acquisition.</p>
+          <div class="social-links">
+            <a href="https://linkedin.com/in/vanshx-gh" target="_blank" class="social-hover"><i class="ri-linkedin-fill"></i></a>
+            <a href="https://instagram.com/vanshx.gh" target="_blank" class="social-hover"><i class="ri-instagram-line"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Legal</h4>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms & Conditions</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="cookie.html">Cookie Policy</a></li>
+            <li><a href="refund.html">Refund Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-links">
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom" style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.05); text-align: center;">
+        <p class="text-muted">&copy; 2026 LeadsForge Agency. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Back to Top"><i class="ri-arrow-up-line"></i></button>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
+
+
+

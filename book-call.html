@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Your Strategy Session - LeadsForge Agency</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .page-header { padding: 10rem 0 5rem; background: var(--card-bg); text-align: center; }
+  </style>
+</head>
+<body>
+  <div id="loader"><div class="spinner"></div></div>
+  <div id="scroll-progress"></div>
+
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="ri-rocket-fill" style="color: var(--primary);"></i>
+        Leads<span>Forge</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="cases.html" class="nav-link">Case Studies</a></li>
+        <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle Dark Mode">
+          <i class="ri-moon-line"></i>
+        </button>
+        <a href="book-call.html" class="btn btn-primary">Book Free Call</a>
+      </div>
+      <button class="mobile-menu-btn" aria-label="Open Menu">
+        <i class="ri-menu-3-line"></i>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="page-header">
+      <div class="container reveal">
+        <h1 class="section-title text-gradient">Book Your Strategy Session</h1>
+      </div>
+    </section>
+    <section style="padding: 4rem 0;">
+      <div class="container reveal">
+        <div class="grid grid-2" style="align-items: start; max-width: 1100px; margin: 0 auto; gap: 4rem;">
+  <div class="reveal">
+    <h2 style="color: white; font-size: 2.5rem; margin-bottom: 1rem; font-family: 'Poppins', sans-serif;">Let's Build Your Acquisition Engine</h2>
+    <p style="font-size: 1.15rem; margin-bottom: 2.5rem; color: var(--text-muted); line-height: 1.7;">Discover how our predictable outbound systems can add massive revenue to your bottom line within 90 days. Zero obligation.</p>
+    
+    <div style="background: rgba(20, 25, 45, 0.4); border: 1px solid rgba(255,255,255,0.05); padding: 2rem; border-radius: 16px; margin-bottom: 2rem;">
+      <h4 style="color: white; margin-bottom: 1.5rem; font-size: 1.2rem;">What happens on this call?</h4>
+      <ul style="list-style: none; padding: 0;">
+        <li style="margin-bottom: 1.2rem; display: flex; align-items: flex-start; gap: 1rem;">
+          <i class="ri-check-circle-fill text-gradient" style="font-size: 1.5rem;"></i> 
+          <span style="color: var(--text-muted); font-size: 1.05rem;">We'll audit your current lead flow and sales process.</span>
+        </li>
+        <li style="margin-bottom: 1.2rem; display: flex; align-items: flex-start; gap: 1rem;">
+          <i class="ri-check-circle-fill text-gradient" style="font-size: 1.5rem;"></i> 
+          <span style="color: var(--text-muted); font-size: 1.05rem;">We'll outline a custom campaign strategy for your specific niche.</span>
+        </li>
+        <li style="display: flex; align-items: flex-start; gap: 1rem;">
+          <i class="ri-check-circle-fill text-gradient" style="font-size: 1.5rem;"></i> 
+          <span style="color: var(--text-muted); font-size: 1.05rem;">We'll provide live ROI projections based on your offer.</span>
+        </li>
+      </ul>
+    </div>
+    
+    <p style="color: var(--text-muted); font-size: 0.95rem; font-style: italic;">* Please note: We only work with B2B companies that have a proven offer and capacity to take on 5-10 new clients per month.</p>
+  </div>
+  
+  <div class="card reveal" style="padding: 3rem; background: rgba(20, 25, 45, 0.6); backdrop-filter: blur(16px); border-radius: 24px;">
+    <h3 style="color: white; margin-bottom: 0.5rem; font-size: 1.8rem; text-align: center;">Secure Your Spot</h3>
+    <p style="text-align: center; color: var(--text-muted); margin-bottom: 2rem;">Fill out the form to view our calendar.</p>
+    
+    <form onsubmit="event.preventDefault(); this.innerHTML = '<div style=\"text-align:center; padding: 2rem 0;\"><i class=\"ri-checkbox-circle-fill\" style=\"font-size: 4rem; color: #10b981;\"></i><h3 style=\"color: white; margin-top: 1rem;\">Request Received!</h3><p style=\"color: var(--text-muted); margin-top: 0.5rem;\">Redirecting to Calendar...</p></div>';" style="display: flex; flex-direction: column; gap: 1.5rem;">
+      <div>
+        <label style="display: block; margin-bottom: 0.5rem; color: #cbd5e1; font-weight: 500;">Full Name</label>
+        <input type="text" placeholder="John Doe" required style="width: 100%; padding: 1.2rem; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; color: white; font-family: inherit; font-size: 1rem;">
+      </div>
+      <div>
+        <label style="display: block; margin-bottom: 0.5rem; color: #cbd5e1; font-weight: 500;">Work Email</label>
+        <input type="email" placeholder="john@company.com" required style="width: 100%; padding: 1.2rem; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; color: white; font-family: inherit; font-size: 1rem;">
+      </div>
+      <div>
+        <label style="display: block; margin-bottom: 0.5rem; color: #cbd5e1; font-weight: 500;">Company Name & URL</label>
+        <input type="text" placeholder="Acme Corp - acme.com" required style="width: 100%; padding: 1.2rem; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; color: white; font-family: inherit; font-size: 1rem;">
+      </div>
+      <button class="btn btn-primary" type="submit" style="width: 100%; padding: 1.2rem; font-size: 1.15rem; border-radius: 12px; margin-top: 0.5rem; box-shadow: 0 10px 25px rgba(99,102,241,0.4);">View Calendar Options <i class="ri-arrow-right-line"></i></button>
+    </form>
+  </div>
+</div>
+      </div>
+    </section>
+  </main>
+
+    <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo mb-3" style="display: inline-flex;">
+            <i class="ri-rocket-fill" style="color: var(--primary);"></i>
+            Leads<span>Forge</span>
+          </a>
+          <p class="text-muted mb-3" style="max-width: 300px;">The premier lead generation agency helping B2B companies scale effortlessly through predictable client acquisition.</p>
+          <div class="social-links">
+            <a href="https://linkedin.com/in/vanshx-gh" target="_blank" class="social-hover"><i class="ri-linkedin-fill"></i></a>
+            <a href="https://instagram.com/vanshx.gh" target="_blank" class="social-hover"><i class="ri-instagram-line"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Legal</h4>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms & Conditions</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="cookie.html">Cookie Policy</a></li>
+            <li><a href="refund.html">Refund Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-links">
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom" style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.05); text-align: center;">
+        <p class="text-muted">&copy; 2026 LeadsForge Agency. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Back to Top"><i class="ri-arrow-up-line"></i></button>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
+
+
